@@ -1,6 +1,3 @@
-<header>
-
-AIzaSyDW0rsOGXH_YDvK6kaUp_ASQlssqHadRLs
 
 <!--
   <<< Author notes: Course header >>>
